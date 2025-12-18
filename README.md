@@ -49,7 +49,7 @@ deno install npm:astro-view-transition-script
 ---
 
 <script>
-  import { withwithViewTransition } from 'astro-view-transition-script';
+  import { withViewTransition } from 'astro-view-transition-script';
 
   withViewTransition({
     // ...
